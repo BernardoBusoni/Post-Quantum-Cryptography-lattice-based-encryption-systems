@@ -1,0 +1,2 @@
+# Post-Quantum-Cryptography-lattice-based-encryption-systems
+Here is my bachelor’s thesis about one of the most important revolutions happening in cryptography right now: Post-Quantum Cryptography! Quantum computers will soon be available on a large scale, standard public-key cryptography is no longer safe. Here is a survey on lattice-based encryption schemes, such as the famous Learning With Errors problem.
